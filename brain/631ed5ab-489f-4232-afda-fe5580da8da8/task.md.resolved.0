@@ -1,0 +1,6 @@
+# Task: Generate OBO Token
+
+- [ ] Create implementation plan <!-- id: 0 -->
+- [ ] Create `get_obo_token.py` script with MSAL <!-- id: 1 -->
+- [ ] Create `requirements.txt` <!-- id: 2 -->
+- [ ] Verify the script (dry run or mock) <!-- id: 3 -->

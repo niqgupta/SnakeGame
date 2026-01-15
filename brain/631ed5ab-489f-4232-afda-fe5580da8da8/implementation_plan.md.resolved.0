@@ -1,0 +1,23 @@
+# OBO Token Generation Plan
+
+The goal is to create a script that takes a user token and generates an On-Behalf-Of (OBO) token using the Microsoft Authentication Library (MSAL).
+
+## User Review Required
+None specific, but user will need to provide their own credentials (ClientID, Secret, etc.) to run it.
+
+## Proposed Changes
+
+### New Files
+#### [NEW] [get_obo_token.py](file:///C:/Users/Nikhil/.gemini/antigravity/scratch/get_obo_token.py)
+A Python script that:
+- Uses `msal.ConfidentialClientApplication`
+- Implements `acquire_token_on_behalf_of`
+- Loads configuration from environment variables or placeholders
+
+#### [NEW] [requirements.txt](file:///C:/Users/Nikhil/.gemini/antigravity/scratch/requirements.txt)
+- `msal`
+
+## Verification Plan
+### Automated Tests
+- None possible without valid credentials.
+- Will verify syntax and library usage.
